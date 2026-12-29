@@ -5,8 +5,8 @@ import ReportItem from './pages/ReportItem.jsx';
 import BrowseItems from './pages/BrowseItems.jsx';
 import ItemDetails from './pages/ItemDetails.jsx';
 
-const name = import.meta.env.VITE_STUDENT_NAME || 'Your Name';
-const roll = import.meta.env.VITE_ROLL_NUMBER || 'Your Roll Number';
+const name = import.meta.env.VITE_STUDENT_NAME || 'Akhlesh Kumar';
+const roll = import.meta.env.VITE_ROLL_NUMBER || '2500320100131';
 
 export default function App() {
   return (
